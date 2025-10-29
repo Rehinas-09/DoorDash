@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      background-color: #333;
+      color: white;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .navbar-buttons {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .navbar-buttons button {
+      padding: 0.5rem 1rem;
+      border: none;
+      background-color: #555;
+      color: white;
+      cursor: pointer;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    .navbar-buttons button:hover {
+      background-color: #777;
+    }
+
+    .content {
+      padding: 2rem;
+      height: 2000px;
+      background: linear-gradient(to bottom, #f0f0f0, #ccc);
+    }
+  </style>
+</head>
+<body>
+    <div class="navbar">
+    <div><strong>My Website</strong></div>
+    <div class="navbar-buttons">
+      <button>Home</button>
+      <button>About</button>
+      <button>Contact</button>
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>Scroll down to see the sticky nav bar stay at the top.</h2>
+    <p>You can add any content here. The buttons in the nav bar will stay in place.</p>
+  </div>
+</body>
+</html>

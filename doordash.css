@@ -1,0 +1,36 @@
+*{
+     box-sizing: border-box;
+}
+body{
+    margin: 0px;
+}
+.container{
+    background-image: url("img/main-bg.webp");
+    height: 650px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.doordash-title{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.doordash-title .content{
+    margin-top: 24px;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+}
+.doordash-title .content .svg2{
+    margin-left: 12px;
+}
+.center-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #ffff;
+}
+.center-content h1{
+    margin: 0;
+}
